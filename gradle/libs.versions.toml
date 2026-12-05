@@ -7,10 +7,10 @@ spring-dependency-management = { id = "io.spring.dependency-management", version
 
 [versions]
 jacoco = "0.8.16"
-spotless-plugin = "8.11.0"
+spotless-plugin = "8.12.0"
 versions-plugin = "0.67.0"
 catalog-update-plugin = "1.1.2"
-spring-boot = "4.1.2"
+spring-boot = "4.2.0"
 spring-dependency-management = "1.1.7"
 
 [libraries]
